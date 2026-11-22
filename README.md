@@ -18,7 +18,7 @@ Planned/core features for the project:
 - Admin dashboard for managing products and orders
 - Responsive user interface
 
-## Tech Stack for this project
+## Tech Stack
 
 - Python
 - Django
